@@ -8,7 +8,8 @@ Eine statische Webvisitenkarte aus HTML und CSS. Kein Build-Schritt, kein Framew
 
 - `index.html` – Startseite mit Profil, Publikationen, Werdegang und Kontakt
 - `impressum.html` – Impressum und Datenschutzerklärung
-- `vladimir-simovic-profil.webp` – Profilbild
+- `vladimir-simovic-profil-1.webp` – Profilbild auf der Startseite
+- `vladimir-simovic-profil.webp` – Profilbild für Vorschau, Icon und strukturierte Daten
 - `buecher-vladimir-simovic.webp` – Foto der Verlagsbücher
 - `fachzeitschriften-vladimir-simovic.webp` – Foto der Fachzeitschriften
 
